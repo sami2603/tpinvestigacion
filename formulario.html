@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post" action="#" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Registroo de usuario</legend>
+                <label for="nombre">Nombre</label><br>
+                <input type="text" name="nombreUsuario" id="nombre" required ><br>
+
+                <label for="apellido">Apellido</label><br>
+                <input type="text" name="apellidoUsuario" id="apellido" required><br>
+
+                <label for="edad">Edad</label><br>
+                <input type="number" name="edadUsuario" id="edad" required><br>
+
+                <label for="correo">Correo electrónico</label><br>
+                <input type="email" name="correoUsuario" id="correo" required><br>
+
+                <label for="contra">Contraseña</label><br>
+                <input type="password" name="contraUsuario" id="contra" required><br>
+
+                <input type="submit" name="Registrarse" value="Registrarse">
+        </fieldset>
+
+        <fieldset>
+            <legend>Encuesta simple</legend>
+            <label>Ingrese el sistema operativo que utiliza</label><br>
+            <input type="radio" name="sistema" value="wind" id="windows" checked>
+            <label for="windows">Windows</label><br>
+
+            <input type="radio" name="sistema" value="mac" id="ios" checked>
+            <label for="ios">MacOS</label><br>
+
+            <input type="radio" name="sistema" value="li" id="linux" checked>
+            <label for="linux">Linux</label><br>
+
+            <label>¿Que lenguajes de programación conoce?</label><br>
+            <input type="checkbox" name="lenguajes" value="prog" id="lenguajeProg" checked>
+            <label for="lenguajeProg">C++</label><br>
+            <input type="checkbox" name="lenguajes2" value="prog2" id="lenguajeProg2" checked>
+            <label for="lenguajeProg2">Phyton</label><br>
+            <input type="checkbox" name="lenguajes3" value="prog3" id="lenguajeProg3" checked>
+            <label for="lenguajeProg3">JavaScript</label><br>
+            <input type="checkbox" name="lenguajes4" value="prog4" id="lenguajeProg4" checked>
+            <label for="lenguajeProg4">PHP</label><br>
+            <input type="checkbox" name="lenguajes5" value="prog5" id="lenguajeProg5" checked>
+            <label for="lenguajeProg5">Swift</label><br>
+
+            <label>Agregue comentarios:</label><br>
+            <textarea name="comentarios" cols="25" rows="15">Escriba aqui...</textarea>
+
+             <input type="submit" name="enviardatos" value="Enviar">
+             <input type="reset" name="borrar" value="Limpiar" disabled>
+        </fieldset>
+
+        <fieldset>
+            <legend>Subida de archivo</legend><br>
+            <label for="archivo">Incluir archivo</label><br>
+            <input type="file" name="selector" id="archivo"><br>
+             <input type="submit" name="subir" value="Enviar">
+        </fieldset>
+
+        <fieldset>
+            <legend>Inscripciones</legend>
+            <label for="nombre">Nombre</label><br>
+            <input type="text" name="nombreAlumno" id="nombres" required><br>
+
+            <label for="apellido">Apellido</label><br>
+            <input type="text" name="apellidoAlumno" id="apellidos" required><br>
+
+            <label for="edad">Edad</label><br>
+            <input type="number" name="edadAlumno" id="edades" required><br>
+
+            <label for="cinturon">Cinturon a rendir</label>
+            <select name="cinturon" id="cinturon">
+                <option value="cel">celeste</option>
+                <option value="ama">amarillo</option>
+                <option value="amav">amarillo punta verde</option>
+                <option value="ver">verde</option>
+                <option value="verA">verde punta azul</option>
+                <option value="azu">azul</option>
+                <option value="azuR">azul punta roja</option>
+                <option value="roj">rojo</option>
+                <option value="rojn">rojo puntas negras</option>
+            </select>
+                <br>
+            <label for="prof">Nombre de profesor</label><br>
+            <input type="text" name="nombreProfesor" id="prof" required><br>
+            <input type="submit" name="subir" value="Enviar">
+        </fieldset>
+         <fieldset>
+                <legend>Cine</legend>
+                <label for="NyAp">Nombre y apellido</label><br>
+                <input type="text" name="nombreyapellido" id="NyAp" required><br>
+                <label for="correo">Correo electrónico</label><br>
+                <input type="email" name="correoelec" id="gmail" size="25"><br>
+                    <label>¿Que pelicula ira a ver?</label><br>
+                     <input type="radio" name="peli" value="Stand" id="standdb">
+                    <label for="standdb">Stand de los besos</label><br>
+                    <input type="radio" name="peli" value="F1" id="formula">
+                    <label for="formula">Formula 1</label><br>
+                    <input type="radio" name="peli" value="Lilo" id="stich">
+                    <label for="stich">Lilo y stich</label><br>
+                    <input type="radio" name="peli" value="comoentrenar" id="dragon">
+                    <label for="dragon">Como entrenar a tu dragon</label><br>
+                <label for="pago">Metodo de pago </label><br>
+                <select name="seleccione" id="pago">
+                    <option value="efec">efectivo</option>
+                    <option value="deb">debito</option>
+                    <option value="cred">credito</option>
+                </select><br>
+            <input type="submit" name="subir" value="Pagar">
+            <input type="reset" name="borrar" value="Cancelar">
+        </fieldset>
+        <fieldset>
+        <legend>Fórmula 1</legend>
+        <label for="NombresyApellidos">Ingrese su nombre y apellido</label><br>
+        <input type="text" name="nombreyapellido" id="NombresyApellidos" required><br>
+        <label>¿Cual es tu escuderia favorita?</label><br>
+        <input type="radio" name="escuderia" value="william" id="williams">
+        <label for="williams">Williams</label><br>
+        <input type="radio" name="escuderia" value="scuderia" id="ferrari">
+        <label for="ferrari">Scuderia Ferrari</label><br>
+        <input type="radio" name="escuderia" value="mercedes" id="amg">
+        <label for="amg">Mercedes-AMG Petronas</label><br>
+        <input type="radio" name="escuderia" value="mc" id="mclaren">
+        <label for="mclaren">Mclaren</label><br>
+        <input type="radio" name="escuderia" value="alp" id="alpine">
+        <label for="alpine">Alpine</label><br>
+        <input type="radio" name="escuderia" value="Haas" id="HaasF1">
+        <label for="HaasF1">Haas F1 Tea,</label><br>
+        <input type="radio" name="escuderia" value="kick" id="kicksauber">
+        <label for="kicksauber">Stake F1 Kick Sauber</label><br>
+        <input type="radio" name="escuderia" value="aston" id="astonmartin">
+        <label for="astonmartin">Aston Martin</label><br>
+        <input type="radio" name="escuderia" value="racing" id="racingbulls">
+        <label for="racingbulls">Racing Bulls</label><br>
+        <input type="radio" name="escuderia" value="red" id="redbull">
+        <label for="redbull">Red Bull</label><br>
+        <label>¿Cual es tu piloto favorito?</label><br>
+        <input type="checkbox" name="pilotos" value="carlos" id="carlossainz">
+        <label for="carlossainz">Carlos Sainz</label>
+        <input type="checkbox" name="pilotos" value="alex" id="alexalbon">
+        <label for="alexalbon">Alex Albon</label>
+        <input type="checkbox" name="pilotos" value="charles" id="charlesleclerc">
+        <label for="charlesleclerc">Charles Leclerc</label>
+        <input type="checkbox" name="pilotos" value="lewis" id="lewishamilton">
+        <label for="lewishamilton">Lewis Hamilton</label><br>
+        <input type="checkbox" name="pilotos" value="george" id="georgerussell">
+        <label for="georgerussell">George Russell</label>
+        <input type="checkbox" name="pilotos" value="kimi" id="kimiantonelli">
+        <label for="kimiantonelli">Kimi Antonelli</label>
+        <input type="checkbox" name="pilotos" value="lando" id="landonorris">
+        <label for="landonorris">Lando Norris</label>
+        <input type="checkbox" name="pilotos" value="oscar" id="oscarpiastri">
+        <label for="oscarpiastri">Oscar Piastri</label><br>
+        <input type="checkbox" name="pilotos" value="pierre" id="pierregasly">
+        <label for="pierregasly">Pierre Gasly</label>
+        <input type="checkbox" name="pilotos" value="fran" id="francolapinto">
+        <label for="francolapinto"> Franco Colapinto</label>
+        <input type="checkbox" name="pilotos" value="esteban" id="ocon">
+        <label for="ocon">Esteban Ocon</label>
+        <input type="checkbox" name="pilotos" value="ollie" id="bearman">
+        <label for="bearman">Oliver Bearman</label><br>
+        <input type="checkbox" name="pilotos" value="nico" id="hulken">
+        <label for="hulken">Nico Hülkenberg</label>
+        <input type="checkbox" name="pilotos" value="gab" id="bortoleto">
+        <label for="bortoleto">Gabriel Bortoleto</label>
+        <input type="checkbox" name="pilotos" value="fernando" id="fernandoalonso">
+        <label for="fernandoalonso">Fernando Alonso</label>
+        <input type="checkbox" name="pilotos" value="lance" id="stroll">
+        <label for="stroll">Lance Stroll</label><br>
+        <input type="checkbox" name="pilotos" value="liam" id="lawson">
+        <label for="lawson">Liam Lawson</label>
+        <input type="checkbox" name="pilotos" value="isack" id="hadjar">
+        <label for="hadjar">Isack Hadjar</label>
+        <input type="checkbox" name="pilotos" value="max" id="verstappen">
+        <label for="verstappen">Max Verstappen</label>
+        <input type="checkbox" name="pilotos" value="yuki" id="tsunoda">
+        <label for="tsunoda">Yuki Tsunoda</label><br>
+
+         <label>¿Cual es tu circuito favorito y por qué?</label><br>
+            <textarea name="comentarios" cols="20" rows="10">Justifique...</textarea>
+
+             <input type="submit" name="enviardatos" value="Enviar">
+             <input type="reset" name="borrar" value="Limpiar" disabled>
+        </fieldset>
+
+        <form>
+    <h2>Encuesta Fórmula 1 🏁</h2>
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre...">
+
+    <label for="equipo">Equipo favorito:</label>
+    <select id="equipo" name="equipo">
+      <option value="">-- Selecciona un equipo --</option>
+      <option value="ferrari">Ferrari</option>
+      <option value="redbull">Red Bull Racing</option>
+      <option value="mercedes">Mercedes</option>
+      <option value="mclaren">McLaren</option>
+      <option value="astonmartin">Aston Martin</option>
+      <option value="other">Otro</option>
+    </select>
+
+    <label for="piloto">Piloto favorito:</label>
+    <input type="text" id="piloto" name="piloto">
+
+    <label for="temporada">Temporada que más disfrutaste:</label>
+    <select id="temporada" name="temporada">
+      <option value="">-- Selecciona una temporada --</option>
+      <option value="2021">2021 (Max vs Lewis)</option>
+      <option value="2022">2022 (Nueva era de autos)</option>
+      <option value="2023">2023 (Dominio de Red Bull)</option>
+      <option value="2024">2024 (Drama)</option>
+      <option value="2025">2025 (La actual)</option>
+    </select>
+
+    <label for="comentario">Comentario:</label>
+    <textarea id="comentario" name="comentario" rows="3" placeholder="¿Qué te gusta de la F1?"></textarea>
+
+    <button type="submit">Enviar 🏎️</button>
+  </form>
+
+    </form>
+           
+</body>
+</html>
